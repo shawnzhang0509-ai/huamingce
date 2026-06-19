@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 96%;
+    --foreground: 230 14% 21%;
+    --card: 0 0% 100%;
+    --card-foreground: 230 14% 21%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 230 14% 21%;
+    --primary: 210 52% 23%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 36% 44%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 40 12% 92%;
+    --muted-foreground: 220 4% 55%;
+    --accent: 150 36% 44%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 350 72% 73%;
+    --destructive-foreground: 230 14% 21%;
+    --border: 40 12% 90%;
+    --input: 40 12% 90%;
+    --ring: 210 52% 23%;
+    --radius: 0.5rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Noto Serif SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', serif;
+  }
+}
+
+@layer utilities {
+  .font-serif-sc {
+    font-family: 'Noto Serif SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', serif;
+  }
+
+  .font-sans-sc {
+    font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  }
+
+  .font-dm {
+    font-family: 'DM Sans', 'Noto Sans SC', sans-serif;
+  }
+
+  .text-brand-blue {
+    color: #1B3A5C;
+  }
+
+  .text-brand-green {
+    color: #4A9B6B;
+  }
+
+  .text-brand-pink {
+    color: #E8919C;
+  }
+
+  .bg-brand-blue {
+    background-color: #1B3A5C;
+  }
+
+  .bg-brand-green {
+    background-color: #4A9B6B;
+  }
+
+  .bg-brand-pink {
+    background-color: #E8919C;
+  }
+
+  .bg-cream {
+    background-color: #F7F4EE;
+  }
+
+  .border-cream {
+    border-color: #E5E2DC;
+  }
+
+  .shadow-card {
+    box-shadow: 0 2px 12px rgba(27, 58, 92, 0.06);
+  }
+
+  .shadow-card-hover {
+    box-shadow: 0 8px 24px rgba(27, 58, 92, 0.12);
+  }
+}
